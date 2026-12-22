@@ -1,0 +1,35 @@
+# Chat With Your Documents – RAG Chatbot
+
+## Project Overview
+This project is a Retrieval-Augmented Generation (RAG) chatbot that retrieves relevant information from uploaded documents.
+
+## Technologies Used
+- Python
+- Streamlit
+- ChromaDB
+- Sentence Transformers
+- LangChain Text Splitters
+- Google Colab
+- Ngrok
+
+## Features
+- Document loading
+- Text splitting
+- Text embeddings
+- Vector database storage
+- Similarity-based information retrieval
+- Interactive Streamlit interface
+
+## Project Files
+- `app.py` – Main chatbot application.
+- `sample_document.txt` – Source document.
+- `Module_4_RAG_Project.ipynb` – Google Colab notebook.
+
+## How to Run
+1. Install the required Python libraries.
+2. Run the Streamlit application.
+3. Open the generated web link.
+4. Enter questions about the document.
+
+## Project Outcome
+Successfully developed and tested a document-based chatbot using RAG and Streamlit.
